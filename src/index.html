@@ -1,15 +1,92 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="sv">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inlämningsuppgift 1 (HTML, CSS, JS)</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tidningsnamn</title>
   </head>
+
   <body>
     <header>
+      <div>
+        <img
+          src="./assets/round.png"
+          alt="Platshållare för tidningens logotyp"
+          width="213"
+          height="215"
+          loading="lazy"
+        />
+        <h1>Tidningsnamn</h1>
+      </div>
+
+      <form role="search">
+        <input type="search" placeholder="Sök" />
+        <button type="submit" aria-label="Search">🔍</button>
+      </form>
+
+      <nav aria-label="Main menu">
+        <button aria-label="Open/close menu">☰ Meny</button>
+        <ul>
+          <li><a href="#">Hem</a></li>
+          <li><a href="#">Senaste nytt</a></li>
+          <li><a href="#">Arkiv</a></li>
+          <li><a href="#">Kontakta oss</a></li>
+        </ul>
+      </nav>
     </header>
-    <main></main>
-    <footer></footer>
+
+    <main>
+      <article>
+        <h2>Huvudartikelns titel</h2>
+        <figure>
+          <img
+            src="./assets/rectangle.png"
+            alt="Rektangulär platshållar-bild"
+            width="513"
+            height="326"
+            loading="lazy"
+          />
+          <figcaption>Byline</figcaption>
+        </figure>
+        <p>
+          Carrot cake muffin donut cotton candy sugar plum. Biscuit caramels
+          chupa chups gummi bears fruitcake marzipan chocolate. Tootsie roll
+          cake bonbon bonbon sweet roll. Gummies chocolate bar pastry tiramisu
+          chocolate sesame snaps. Cupcake biscuit jelly marshmallow liquorice
+          bear claw fruitcake. Jelly donut gummies jelly beans bonbon. Ice cream
+          cake croissant gummies candy canes icing pastry pastry. Cookie ice
+          cream chocolate bonbon cheesecake cookie sweet roll pudding carrot
+          cake. Chocolate bear claw caramels wafer sweet topping sweet.
+        </p>
+        <blockquote>
+          Apple pie pie cupcake dessert lollipop icing toffee soufflé. Bonbon
+          ice cream marshmallow sesame snaps chupa chups lemon drops.
+        </blockquote>
+        <button>Läs mer</button>
+      </article>
+
+      <article>
+        <h2>Andra artikelns titel</h2>
+      </article>
+      <article>
+        <h2>Tredje artikelns titel</h2>
+      </article>
+    </main>
+
+    <footer>
+      <section>
+        <p>Företagsnamn</p>
+        <p>Adress</p>
+        <p>Telefon</p>
+        <p>E-Post</p>
+      </section>
+      <section>
+        <p>Sitemap</p>
+        <p>Om oss</p>
+      </section>
+      <section>
+        <p>Sociala medier</p>
+      </section>
+    </footer>
   </body>
 </html>
-
