@@ -1,4 +1,3 @@
-
 # Inlämningsuppgift 1, HTML
 
 Detta är inlämningsuppgift 1 i Jennis kurs: 'HTML, CSS, JS', på Medieinstitutets Systemutvcklare .Net utbildning med start hösten 2025.
@@ -16,57 +15,62 @@ Snarare ska koden se ut som något i stil av:
 </header>
 ```
 
---- 
+---
 
 ## Uppgiftens innehåll och story points:
 
 - [x] Starta inlämningsuppgiften via GitHub Classroom - 0,5 SP
 - [ ] Bryt ned uppgiften i mindre uppgifter (agila metoder) - 0,5 SP
 - [ ] Skriva HTML för:
-    - [ ] header - 1 SP
-    - [ ] main - 1 SP
-    - [ ] footer / socials - 0,5 SP
+  - [ ] header - 0,5 SP
+  - [ ] main - 0,5 SP
+  - [ ] footer / socials - 0,5 SP
 - [ ] Tillgänglighetsgranska koden - 1 SP
 - [ ] Validera HTML-koden - 1 SP
 - [ ] Inlämning - 0,5 SP
 
-
 ## Tillgänglighetsgranskning av koden + AI-hjälp:
+
 Jag har tillgänglighetsgranskat koden dels med hjälp av webbläsarens utvecklarverktyg, samt dels via att be AI om hjälp med att tillgänglighetsgranska koden.
 
 ### Jämförelse mellan webbläsarnas utvecklarverktyg vs AI:
+
 - Saknas något i endera av dessa?
 - Ger olika AI-verktyg olika resultat?
 
 ## Granskning av tidsestimat:
+
 Resultatet av en jämförelse av utfallet mellan mina estimat och verkligheten vad gäller story points.
 
 ### Tabell (resultat av tidsestimering):
 
-| Uppgift   | Estimat | Utfall |
-| --------- | ------- | ------ |
-| Starta inlämningsuppgiften | 0,5 SP  | 0,5 SP   |
-| Bryt ned uppgiften | 0,5 SP  | 1 SP   |
+| Uppgift                      | Estimat | Utfall |
+| ---------------------------- | ------- | ------ |
+| Starta inlämningsuppgiften   | 0,5 SP  | 0,5 SP |
+| Bryt ned uppgiften           | 0,5 SP  | 1 SP   |
 | Skriva HTML för navigationen | 0,5 SP  | ? SP   |
-| Skriva HTML för ... | 0,5 SP  | ? SP   |
-| Skriva HTML för ... | 0,5 SP  | ? SP   |
+| Skriva HTML för ...          | 0,5 SP  | ? SP   |
+| Skriva HTML för ...          | 0,5 SP  | ? SP   |
 | Tillgänglighetsgranska koden | 0,5 SP  | ? SP   |
-| Validera HTML-koden | 0,5 SP  | ? SP   |
-| Inlämning | 0,5 SP  | ? SP   |
+| Validera HTML-koden          | 0,5 SP  | ? SP   |
+| Inlämning                    | 0,5 SP  | ? SP   |
 
 ### Sammanfattning av resultat:
+
 - Jag har lärt mig att ta höjd för att bryta ned uppgiften vad gäller mina tidsuppskattningar. Till nästa gång ska jag komma ihåg att denna del tar mer tid än man tror.
 
 ## Validering av koden:
-- Koden har validerats, och jag har fixat eventuella fel. 
+
+- Koden har validerats, och jag har fixat eventuella fel.
 - Dokumentation (PDF/bildfil) av valideringens resultat har inkluderats i detta repo.
 
 [![Skärmdump på validering](src/assets/validation-screenshot.svg)] från [W3C Validator](https://validator.w3.org/detailed.html).
 
-
 ## Inlämning
+
 - Jag har comittat koden och pushat den till GitHub.
 - Jag har kopierat länken till mitt repo, och lämnat länken i inlämningsboxen på itsLearning.
+
 ---
 
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/mHa02F-Z)

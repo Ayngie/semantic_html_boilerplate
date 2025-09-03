@@ -8,7 +8,7 @@
 
   <body>
     <header>
-      <div>
+      <a href="#" aria-label="Hem">
         <img
           src="./assets/round.png"
           alt="Platshållare för tidningens logotyp"
@@ -17,16 +17,24 @@
           loading="lazy"
         />
         <h1>Tidningsnamn</h1>
-      </div>
+      </a>
 
-      <form role="search">
-        <input type="search" placeholder="Sök" />
-        <button type="submit" aria-label="Search">🔍</button>
+      <button
+        aria-label="Open/close menu"
+        aria-controls="main-menu"
+        aria-expanded="false"
+      >
+        ☰ Meny
+      </button>
+
+      <form>
+        <label for="site-search" class="sr-only">Sök</label>
+        <input type="search" id="site-search" placeholder="Sök" />
+        <button type="submit" aria-label="Sök">🔍</button>
       </form>
 
       <nav aria-label="Main menu">
-        <button aria-label="Open/close menu">☰ Meny</button>
-        <ul>
+        <ul id="main-menu">
           <li><a href="#">Hem</a></li>
           <li><a href="#">Senaste nytt</a></li>
           <li><a href="#">Arkiv</a></li>
@@ -46,9 +54,10 @@
             height="326"
             loading="lazy"
           />
-          <figcaption>Byline</figcaption>
+          <figcaption lang="en">Byline</figcaption>
         </figure>
-        <p>
+
+        <p lang="en">
           Carrot cake muffin donut cotton candy sugar plum. Biscuit caramels
           chupa chups gummi bears fruitcake marzipan chocolate. Tootsie roll
           cake bonbon bonbon sweet roll. Gummies chocolate bar pastry tiramisu
@@ -58,35 +67,122 @@
           cream chocolate bonbon cheesecake cookie sweet roll pudding carrot
           cake. Chocolate bear claw caramels wafer sweet topping sweet.
         </p>
-        <blockquote>
+
+        <blockquote lang="en">
           Apple pie pie cupcake dessert lollipop icing toffee soufflé. Bonbon
           ice cream marshmallow sesame snaps chupa chups lemon drops.
         </blockquote>
+
         <button>Läs mer</button>
       </article>
 
       <article>
         <h2>Andra artikelns titel</h2>
+
+        <figure>
+          <img
+            src="./assets/rectangle.png"
+            alt="Rektangulär platshållar-bild"
+            width="513"
+            height="326"
+            loading="lazy"
+          />
+          <figcaption lang="en">Byline</figcaption>
+        </figure>
+
+        <p lang="en">
+          The path of the righteous man is beset on all sides by the iniquities
+          of the selfish and the tyranny of evil men. Blessed is he who, in the
+          name of charity and good will, shepherds the weak through the valley
+          of darkness, for he is truly his brother's keeper and the finder of
+          lost children. And I will strike down upon thee with great vengeance
+          and furious anger those who would attempt to poison and destroy My
+          brothers. And you will know My name is the Lord when I lay My
+          vengeance upon thee. Now that we know who you are, I know who I am.
+          I'm not a mistake! It all makes sense! In a comic.
+        </p>
+
+        <button>Läs mer</button>
       </article>
-      <article>
-        <h2>Tredje artikelns titel</h2>
-      </article>
+
+      <section>
+        <article>
+          <h2>Tredje artikelns titel</h2>
+
+          <figure>
+            <img
+              src="./assets/rectangle.png"
+              alt="Rektangulär platshållar-bild"
+              width="513"
+              height="326"
+              loading="lazy"
+            />
+            <figcaption lang="en">Byline</figcaption>
+          </figure>
+
+          <p lang="en">
+            Lorizzle ipsizzle phat shizzle my nizzle crocodizzle amizzle, yo
+            mamma get down get down things. Nullam sapien velizzle, the bizzle
+            shit, suscipit crackalackin, gravida cool, arcu. Pellentesque
+            egizzle for sure. Sed erizzle.
+          </p>
+
+          <button>Läs mer</button>
+        </article>
+
+        <aside aria-labelledby="tipsa-redaktionen">
+          <h2 id="tipsa-redaktionen">Tipsa redaktionen</h2>
+          <form>
+            <label for="name">Ditt namn</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Din e-post</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="phone">Din telefon</label>
+            <input type="tel" id="phone" name="phone" required />
+
+            <label for="subject">Välj ämne</label>
+            <select id="subject" name="subject" required>
+              <option value="">↓</option>
+              <option value="feedback">Feedback</option>
+              <option value="question">Fråga</option>
+              <option value="other">Annat</option>
+            </select>
+
+            <label for="message">Meddelande</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <label for="contact">Kontakta mig</label>
+            <input type="checkbox" id="contact" name="contact" />
+
+            <button type="submit">Skicka</button>
+
+            <details>
+              <summary><span>GDPR och villkor</span><span> ↓ </span></summary>
+              <p>GDPR info...</p>
+              <p>Villkor info...</p>
+            </details>
+          </form>
+        </aside>
+      </section>
     </main>
 
     <footer>
-      <section>
+      <address>
         <p>Företagsnamn</p>
         <p>Adress</p>
-        <p>Telefon</p>
-        <p>E-Post</p>
-      </section>
-      <section>
+        <p><a href="tel:+461234567">Telefon</a></p>
+        <p><a href="mailto:info@foretagsnamn.se">E-Post</a></p>
+      </address>
+
+      <div>
         <p>Sitemap</p>
         <p>Om oss</p>
-      </section>
-      <section>
+      </div>
+      <div>
         <p>Sociala medier</p>
-      </section>
+      </div>
     </footer>
   </body>
 </html>
