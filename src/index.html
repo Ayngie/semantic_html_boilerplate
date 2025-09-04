@@ -27,22 +27,15 @@
 
       <!-- NAVIGATION MENU -->
       <nav aria-label="Huvudmeny">
-        <button
-          type="button"
-          class="menu-toggle"
-          aria-label="Öppna/stäng meny"
-          aria-controls="primary-nav"
-          aria-expanded="false"
-        >
-          ☰ Meny
-        </button>
-
-        <ul id="primary-nav" class="nav-list">
-          <li><a href="#">Hem</a></li>
-          <li><a href="#">Senaste nytt</a></li>
-          <li><a href="#">Arkiv</a></li>
-          <li><a href="#">Kontakta oss</a></li>
-        </ul>
+        <details>
+          <summary aria-label="Öppna/stäng meny">☰ Meny</summary>
+          <ul>
+            <li><a href="#">Hem</a></li>
+            <li><a href="#">Senaste nytt</a></li>
+            <li><a href="#">Arkiv</a></li>
+            <li><a href="#">Kontakta oss</a></li>
+          </ul>
+        </details>
       </nav>
 
       <!-- SEARCH FORM -->
