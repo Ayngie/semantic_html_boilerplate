@@ -2,18 +2,24 @@
 
 Detta är inlämningsuppgift 1 i Jennis kurs: 'HTML, CSS, JS', på Medieinstitutets Systemutvcklare .Net utbildning med start hösten 2025.
 
-Denna uppgift ska kodas i ENBART HTML, för att vi ska få chansen att enbart använda semantisk html.
+## Beskrivning av uppgift:
 
-Färdiga resultatet ska EJ se ut exakt som Jennis exempelbild som vi arbetar efter (iom då krävs CSS).
+- Vi ska, med enbart semantisk HTML (ej CSS/JS) skapa grunden för en site som i så hög grad som möjligt ska efterlikna två exempelbilder.
 
-Snarare ska koden se ut som något i stil av:
+- Resultatet kommer alltså EJ se ut exakt som de exempelbilder vi arbetar efter (iom då krävs CSS). Snarare ska koden se ut som något i stil av:
+  ```
+  <header>
+  <div><img alt="logo"></div>
+  <h1>Tidningsnamn</h1>
+  </header>
+  ```
+- Exempelbilderna som vi ska efterlikna visar en mobilvy samt en desktopvy:
 
-```
-<header>
-<div><img alt="logo"></div>
-<h1>Tidningsnamn</h1>
-</header>
-```
+![Mobilvy](./src/assets/mobile.jpg "Exempelbild av mobilvy")
+_Exempelbild av mobilvy._
+
+![Desktopvy](./src/assets/desktop.jpg "Exempelbild av desktopvy")
+_Exempelbild av desktopvy._
 
 ---
 
