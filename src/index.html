@@ -47,7 +47,7 @@
       <!-- SEARCH FORM -->
       <form role="search">
         <label for="site-search" class="sr-only">Sök</label>
-        <input type="search" id="site-search" placeholder="Sök" />
+        <input type="search" name="search" id="site-search" placeholder="Sök" />
         <input type="submit" value="Sök 🔍" aria-label="Sök" />
       </form>
     </header>
@@ -151,22 +151,37 @@
 
             <label>
               <span>Ditt namn</span>
-              <input type="text" placeholder="För- och efternamn" required />
+              <input
+                type="text"
+                name="fullName"
+                placeholder="För- och efternamn"
+                required
+              />
             </label>
 
             <label
               ><span>Din e-post</span>
-              <input type="email" placeholder="exempel@exempel.se" required />
+              <input
+                type="email"
+                name="email"
+                placeholder="exempel@exempel.se"
+                required
+              />
             </label>
 
             <label>
               <span>Din telefon</span>
-              <input type="tel" placeholder="+46701234567" required />
+              <input
+                type="tel"
+                name="phone"
+                placeholder="+46701234567"
+                required
+              />
             </label>
 
             <label>
               <span>Välj ämne</span>
-              <select required>
+              <select name="subject" required>
                 <option value="">↓</option>
                 <option value="feedback">Feedback</option>
                 <option value="question">Fråga</option>
@@ -177,6 +192,7 @@
             <label
               ><span>Meddelande</span>
               <textarea
+                name="message"
                 rows="4"
                 placeholder="Skriv ditt meddelande här..."
                 required
@@ -185,7 +201,7 @@
 
             <label
               ><span>Kontakta mig</span>
-              <input type="checkbox" />
+              <input type="checkbox" name="kontaktaMig" />
             </label>
 
             <input type="submit" value="Skicka" />
