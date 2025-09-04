@@ -27,7 +27,7 @@
 
       <!-- NAVIGATION MENU -->
       <nav aria-label="Huvudmeny">
-        <details>
+        <details class="nav-mobile">
           <summary aria-label="Öppna/stäng meny">☰ Meny</summary>
           <ul>
             <li><a href="#">Hem</a></li>
@@ -36,6 +36,12 @@
             <li><a href="#">Kontakta oss</a></li>
           </ul>
         </details>
+        <ul class="nav-desktop">
+          <li><a href="#">Hem</a></li>
+          <li><a href="#">Senaste nytt</a></li>
+          <li><a href="#">Arkiv</a></li>
+          <li><a href="#">Kontakta oss</a></li>
+        </ul>
       </nav>
 
       <!-- SEARCH FORM -->
@@ -47,7 +53,7 @@
     </header>
 
     <main>
-      <section>
+      <div>
         <article>
           <h2>Huvudartikelns titel</h2>
           <figure>
@@ -133,9 +139,9 @@
 
           <button>Läs mer</button>
         </article>
-      </section>
+      </div>
 
-      <aside role="complementary" aria-labelledby="tipsa-redaktionen">
+      <aside aria-labelledby="tipsa-redaktionen">
         <h2 id="tipsa-redaktionen">Tipsa redaktionen</h2>
         <form>
           <fieldset>
