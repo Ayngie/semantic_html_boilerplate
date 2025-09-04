@@ -148,28 +148,45 @@
             <legend class="sr-only">
               Fyll i fälten för att tipsa redaktionen
             </legend>
-            <label for="name">Ditt namn</label>
-            <input type="text" id="name" name="name" required />
 
-            <label for="email">Din e-post</label>
-            <input type="email" id="email" name="email" required />
+            <label>
+              <span>Ditt namn</span>
+              <input type="text" placeholder="För- och efternamn" required />
+            </label>
 
-            <label for="phone">Din telefon</label>
-            <input type="tel" id="phone" name="phone" required />
+            <label
+              ><span>Din e-post</span>
+              <input type="email" placeholder="exempel@exempel.se" required />
+            </label>
 
-            <label for="subject">Välj ämne</label>
-            <select id="subject" name="subject" required>
-              <option value="">↓</option>
-              <option value="feedback">Feedback</option>
-              <option value="question">Fråga</option>
-              <option value="other">Annat</option>
-            </select>
+            <label>
+              <span>Din telefon</span>
+              <input type="tel" placeholder="+46701234567" required />
+            </label>
 
-            <label for="message">Meddelande</label>
-            <textarea id="message" name="message" rows="4" required></textarea>
+            <label>
+              <span>Välj ämne</span>
+              <select required>
+                <option value="">↓</option>
+                <option value="feedback">Feedback</option>
+                <option value="question">Fråga</option>
+                <option value="other">Annat</option>
+              </select>
+            </label>
 
-            <label for="contact">Kontakta mig</label>
-            <input type="checkbox" id="contact" name="contact" />
+            <label
+              ><span>Meddelande</span>
+              <textarea
+                rows="4"
+                placeholder="Skriv ditt meddelande här..."
+                required
+              ></textarea>
+            </label>
+
+            <label
+              ><span>Kontakta mig</span>
+              <input type="checkbox" />
+            </label>
 
             <button type="submit">Skicka</button>
 
