@@ -70,7 +70,7 @@ Jag har lärt mig att ta höjd för att bryta ned uppgiften vad gäller mina tid
 
 ## Validering av koden:
 
-- Koden har validerats, och jag har fixat eventuella fel. Obs! Att jag har låtit de självstängande taggarna ha kvar sin "trailing slash", och detta "flaggas" därföf i valideringen.
+- Koden har validerats, och jag har fixat eventuella fel. Obs! Att jag har låtit de självstängande taggarna ha kvar sin "trailing slash", och detta "flaggas" därföf i valideringen. Likaså behåller jag aria-label på social media div:en, för a11y fördelar.
 - Dokumentation (PDF/bildfil) av valideringens resultat har inkluderats i detta repo:
 
 [Se resultat av validering (Öppna PDF)](/src/assets/html_validation_results.pdf).
