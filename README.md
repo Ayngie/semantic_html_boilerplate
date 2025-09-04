@@ -67,7 +67,7 @@ Jag har lärt mig att ta höjd för att bryta ned uppgiften vad gäller mina tid
 - Koden har validerats, och jag har fixat eventuella fel.
 - Dokumentation (PDF/bildfil) av valideringens resultat har inkluderats i detta repo:
 
-[Resultat av validering (Öppna PDF)](/src/assets/html_validation_results.pdf).
+[Se resultat av validering (Öppna PDF)](/src/assets/html_validation_results.pdf).
 
 ## Inlämning:
 
