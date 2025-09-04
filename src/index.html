@@ -4,10 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tidningsnamn</title>
+    <meta
+      name="description"
+      content="Tidning med artiklar, senaste nytt, arkiv,
+    och du kan tipsa redationen."
+    />
   </head>
 
   <body>
     <header>
+      <!-- PAGE LOGO AND TITLE -->
       <a href="#" aria-label="Hem">
         <img
           src="./assets/round.png"
@@ -19,93 +25,98 @@
         <h1>Tidningsnamn</h1>
       </a>
 
-      <button
-        aria-label="Open/close menu"
-        aria-controls="main-menu"
-        aria-expanded="false"
-      >
-        ☰ Meny
-      </button>
+      <!-- NAVIGATION MENU -->
+      <nav aria-label="Huvudmeny">
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Öppna/stäng meny"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+        >
+          ☰ Meny
+        </button>
 
-      <form>
-        <label for="site-search" class="sr-only">Sök</label>
-        <input type="search" id="site-search" placeholder="Sök" />
-        <button type="submit" aria-label="Sök">🔍</button>
-      </form>
-
-      <nav aria-label="Main menu">
-        <ul id="main-menu">
+        <ul id="primary-nav" class="nav-list">
           <li><a href="#">Hem</a></li>
           <li><a href="#">Senaste nytt</a></li>
           <li><a href="#">Arkiv</a></li>
           <li><a href="#">Kontakta oss</a></li>
         </ul>
       </nav>
+
+      <!-- SEARCH FORM -->
+      <form role="search">
+        <label for="site-search" class="sr-only">Sök</label>
+        <input type="search" id="site-search" placeholder="Sök" />
+        <button type="submit" aria-label="Sök">🔍</button>
+      </form>
     </header>
 
     <main>
-      <article>
-        <h2>Huvudartikelns titel</h2>
-        <figure>
-          <img
-            src="./assets/rectangle.png"
-            alt="Rektangulär platshållar-bild"
-            width="513"
-            height="326"
-            loading="lazy"
-          />
-          <figcaption lang="en">Byline</figcaption>
-        </figure>
-
-        <p lang="en">
-          Carrot cake muffin donut cotton candy sugar plum. Biscuit caramels
-          chupa chups gummi bears fruitcake marzipan chocolate. Tootsie roll
-          cake bonbon bonbon sweet roll. Gummies chocolate bar pastry tiramisu
-          chocolate sesame snaps. Cupcake biscuit jelly marshmallow liquorice
-          bear claw fruitcake. Jelly donut gummies jelly beans bonbon. Ice cream
-          cake croissant gummies candy canes icing pastry pastry. Cookie ice
-          cream chocolate bonbon cheesecake cookie sweet roll pudding carrot
-          cake. Chocolate bear claw caramels wafer sweet topping sweet.
-        </p>
-
-        <blockquote lang="en">
-          Apple pie pie cupcake dessert lollipop icing toffee soufflé. Bonbon
-          ice cream marshmallow sesame snaps chupa chups lemon drops.
-        </blockquote>
-
-        <button>Läs mer</button>
-      </article>
-
-      <article>
-        <h2>Andra artikelns titel</h2>
-
-        <figure>
-          <img
-            src="./assets/rectangle.png"
-            alt="Rektangulär platshållar-bild"
-            width="513"
-            height="326"
-            loading="lazy"
-          />
-          <figcaption lang="en">Byline</figcaption>
-        </figure>
-
-        <p lang="en">
-          The path of the righteous man is beset on all sides by the iniquities
-          of the selfish and the tyranny of evil men. Blessed is he who, in the
-          name of charity and good will, shepherds the weak through the valley
-          of darkness, for he is truly his brother's keeper and the finder of
-          lost children. And I will strike down upon thee with great vengeance
-          and furious anger those who would attempt to poison and destroy My
-          brothers. And you will know My name is the Lord when I lay My
-          vengeance upon thee. Now that we know who you are, I know who I am.
-          I'm not a mistake! It all makes sense! In a comic.
-        </p>
-
-        <button>Läs mer</button>
-      </article>
-
       <section>
+        <article>
+          <h2>Huvudartikelns titel</h2>
+          <figure>
+            <img
+              src="./assets/rectangle.png"
+              alt="Rektangulär platshållar-bild"
+              width="513"
+              height="326"
+              loading="lazy"
+            />
+            <figcaption>Byline</figcaption>
+          </figure>
+
+          <p lang="en">
+            Carrot cake muffin donut cotton candy sugar plum. Biscuit caramels
+            chupa chups gummi bears fruitcake marzipan chocolate. Tootsie roll
+            cake bonbon bonbon sweet roll. Gummies chocolate bar pastry tiramisu
+            chocolate sesame snaps. Cupcake biscuit jelly marshmallow liquorice
+            bear claw fruitcake. Jelly donut gummies jelly beans bonbon. Ice
+            cream cake croissant gummies candy canes icing pastry pastry. Cookie
+            ice cream chocolate bonbon cheesecake cookie sweet roll pudding
+            carrot cake. Chocolate bear claw caramels wafer sweet topping sweet.
+          </p>
+
+          <blockquote lang="en">
+            Apple pie pie cupcake dessert lollipop icing toffee soufflé. Bonbon
+            ice cream marshmallow sesame snaps chupa chups lemon drops.
+          </blockquote>
+
+          <button>Läs mer</button>
+        </article>
+
+        <article>
+          <h2>Andra artikelns titel</h2>
+
+          <figure>
+            <img
+              src="./assets/rectangle.png"
+              alt="Rektangulär platshållar-bild"
+              width="513"
+              height="326"
+              loading="lazy"
+            />
+            <figcaption>Byline</figcaption>
+          </figure>
+
+          <p lang="en">
+            The path of the righteous man is beset on all sides by the
+            iniquities of the selfish and the tyranny of evil men. Blessed is he
+            who, in the name of charity and good will, shepherds the weak
+            through the valley of darkness, for he is truly his brother's keeper
+            and the finder of lost children. And I will strike down upon thee
+            with great vengeance and furious anger those who would attempt to
+            poison and destroy My brothers. And you will know My name is the
+            Lord when I lay My vengeance upon thee. Now that we know who you
+            are, I know who I am. I'm not a mistake! It all makes sense! In a
+            comic.
+          </p>
+
+          <button>Läs mer</button>
+        </article>
+
         <article>
           <h2>Tredje artikelns titel</h2>
 
@@ -117,7 +128,7 @@
               height="326"
               loading="lazy"
             />
-            <figcaption lang="en">Byline</figcaption>
+            <figcaption>Byline</figcaption>
           </figure>
 
           <p lang="en">
@@ -129,10 +140,12 @@
 
           <button>Läs mer</button>
         </article>
+      </section>
 
-        <aside aria-labelledby="tipsa-redaktionen">
-          <h2 id="tipsa-redaktionen">Tipsa redaktionen</h2>
-          <form>
+      <aside role="complementary" aria-labelledby="tipsa-redaktionen">
+        <h2 id="tipsa-redaktionen">Tipsa redaktionen</h2>
+        <form>
+          <fieldset>
             <label for="name">Ditt namn</label>
             <input type="text" id="name" name="name" required />
 
@@ -163,9 +176,9 @@
               <p>GDPR info...</p>
               <p>Villkor info...</p>
             </details>
-          </form>
-        </aside>
-      </section>
+          </fieldset>
+        </form>
+      </aside>
     </main>
 
     <footer>
@@ -176,10 +189,13 @@
         <p><a href="mailto:info@foretagsnamn.se">E-Post</a></p>
       </address>
 
-      <div>
-        <p>Sitemap</p>
-        <p>Om oss</p>
-      </div>
+      <nav aria-label="Sidfotsnavigation">
+        <ul>
+          <li><a href="#">Sitemap</a></li>
+          <li><a href="#">Om oss</a></li>
+        </ul>
+      </nav>
+
       <div>
         <p>Sociala medier</p>
       </div>
