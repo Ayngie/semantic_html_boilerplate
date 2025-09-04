@@ -20,13 +20,13 @@ Snarare ska koden se ut som något i stil av:
 ## Uppgiftens innehåll och story points:
 
 - [x] Starta inlämningsuppgiften via GitHub Classroom - 0,5 SP
-- [ ] Bryt ned uppgiften i mindre uppgifter (agila metoder) - 0,5 SP
-- [ ] Skriva HTML för:
-  - [ ] header - 0,5 SP
-  - [ ] main - 0,5 SP
-  - [ ] footer / socials - 0,5 SP
+- [x] Bryt ned uppgiften i mindre uppgifter (agila metoder) - 0,5 SP
+- [x] Skriva HTML för:
+  - [x] header - 0,5 SP
+  - [x] main - 0,5 SP
+  - [x] footer / socials - 0,5 SP
 - [ ] Tillgänglighetsgranska koden - 1 SP
-- [ ] Validera HTML-koden - 1 SP
+- [x] Validera HTML-koden - 1 SP
 - [ ] Inlämning - 0,5 SP
 
 ## Tillgänglighetsgranskning av koden + AI-hjälp:
@@ -48,12 +48,12 @@ Resultatet av en jämförelse av utfallet mellan mina estimat och verkligheten v
 | ---------------------------- | ------- | ------ |
 | Starta inlämningsuppgiften   | 0,5 SP  | 0,5 SP |
 | Bryt ned uppgiften           | 0,5 SP  | 1 SP   |
-| Skriva HTML för navigationen | 0,5 SP  | ? SP   |
-| Skriva HTML för ...          | 0,5 SP  | ? SP   |
-| Skriva HTML för ...          | 0,5 SP  | ? SP   |
-| Tillgänglighetsgranska koden | 0,5 SP  | ? SP   |
-| Validera HTML-koden          | 0,5 SP  | ? SP   |
-| Inlämning                    | 0,5 SP  | ? SP   |
+| Skriva HTML för header       | 0,5 SP  | 0,5 SP |
+| Skriva HTML för main         | 0,5 SP  | 0,5 SP |
+| Skriva HTML för footer       | 0,5 SP  | 0,5 SP |
+| Tillgänglighetsgranska koden | 0,5 SP  | 0,3 SP |
+| Validera HTML-koden          | 0,5 SP  | 0,1 SP |
+| Inlämning                    | 0,5 SP  | 0.1 SP |
 
 ### Sammanfattning av resultat:
 
