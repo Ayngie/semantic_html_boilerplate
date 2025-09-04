@@ -15,10 +15,10 @@ Detta är inlämningsuppgift 1 i Jennis kurs: 'HTML, CSS, JS', på Medieinstitut
   ```
 - Exempelbilderna som vi ska efterlikna visar en mobilvy samt en desktopvy:
 
-![Mobilvy](./src/assets/mobile.jpg "Exempelbild av mobilvy")
+![Mobilvy](./src/assets/mobile_example.jpg "Exempelbild av mobilvy")
 _Exempelbild av mobilvy._
 
-![Desktopvy](./src/assets/desktop.jpg "Exempelbild av desktopvy")
+![Desktopvy](./src/assets/desktop_example.jpg "Exempelbild av desktopvy")
 _Exempelbild av desktopvy._
 
 ---
