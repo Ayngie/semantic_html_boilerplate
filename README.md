@@ -33,7 +33,7 @@ _Exempelbild av desktopvy._
   - [x] footer / socials - 0,5 SP
 - [x] Tillgänglighetsgranska koden - 1 SP
 - [x] Validera HTML-koden - 1 SP
-- [] Inlämning - 0,5 SP
+- [x] Inlämning - 0,5 SP
 
 ## Tillgänglighetsgranskning av koden + AI-hjälp:
 
