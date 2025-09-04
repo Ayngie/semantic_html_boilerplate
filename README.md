@@ -38,29 +38,29 @@ Jag har tillgänglighetsgranskat koden dels med hjälp av webbläsarens utveckla
 - **Saknas något i endera av dessa?**
   Svar: Lighthouse gav en fullt godkänd analys direkt, medan Firefox därefter hittade nedslag ("Focusable elements should have interactive semantics"). När jag sedan använde verktyget WAVE i Firefox hittade den dock inga fel.
 
-  AI-verktygen däremot gillar att slänga på mycket olika attribut för ökad tillgänglighet på elementen, attribut som ibland är överflödiga.
+  AI-verktygen däremot gillar att föreslå många olika attribut för ökad tillgänglighet på elementen, attribut som ibland är överflödiga.
 
 - **Ger olika AI-verktyg olika resultat?**
-  Svar: Ja. Olika AI-kan vara olika pushiga vad gäller attribut för att öka tillgänglighet, medan andra anser dem överflödiga.
+  Svar: Ja. Vissa AI föreslår många olika attribut för att öka tillgänglighet, medan andra anser samma attribut överflödiga.
 
 ## Granskning av tidsestimat:
 
 ### Tabell: resultat av utfall av tidsestimering / story points:
 
-| Uppgift                      | Estimat | Utfall |
-| ---------------------------- | ------- | ------ |
-| Starta inlämningsuppgiften   | 0,5 SP  | 0,5 SP |
-| Bryt ned uppgiften           | 0,5 SP  | 1 SP   |
-| Skriva HTML för header       | 0,5 SP  | 0,5 SP |
-| Skriva HTML för main         | 0,5 SP  | 0,5 SP |
-| Skriva HTML för footer       | 0,5 SP  | 0,5 SP |
-| Tillgänglighetsgranska koden | 0,5 SP  | 0,3 SP |
-| Validera HTML-koden          | 0,5 SP  | 0,1 SP |
-| Inlämning                    | 0,5 SP  | 0.1 SP |
+| Uppgift                                 | Estimat | Utfall |
+| --------------------------------------- | ------- | ------ |
+| Starta inlämningsuppgiften              | 0,5 SP  | 0,1 SP |
+| Strukturera upp och bryta ned uppgiften | 0,5 SP  | 0,7 SP |
+| Skriva HTML för header                  | 0,5 SP  | 0,5 SP |
+| Skriva HTML för main                    | 0,5 SP  | 0,5 SP |
+| Skriva HTML för footer                  | 0,5 SP  | 0,5 SP |
+| Tillgänglighetsgranska koden            | 0,5 SP  | 0,2 SP |
+| Validera HTML-koden                     | 0,5 SP  | 0,2 SP |
+| Inlämning                               | 0,5 SP  | 0.1 SP |
 
 ### Sammanfattning av resultat:
 
-Jag har lärt mig att ta höjd för att bryta ned uppgiften vad gäller mina tidsuppskattningar. Till nästa gång ska jag komma ihåg att denna del tar mer tid än man tror. I övrigt tycker jag att jag har estimerat ganska bra.
+Jag har lärt mig att ta höjd för att bryta ned uppgiften vad gäller mina tidsuppskattningar. Till nästa gång ska jag komma ihåg att denna del tar mer tid än man tror. I övrigt tycker jag att jag har estimerat ganska bra (dock var vissa mindre moment väldigt snabba).
 
 ## Validering av koden:
 
