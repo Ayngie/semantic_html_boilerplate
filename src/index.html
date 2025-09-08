@@ -14,6 +14,7 @@
   <body>
     <header>
       <!-- PAGE LOGO AND TITLE -->
+      <div class="site-branding">
       <a href="#" aria-label="Hem">
         <img
           src="./assets/round_placeholder_image.png"
@@ -24,6 +25,18 @@
         />
         <h1>Tidningsnamn</h1>
       </a>
+      </div>
+
+      <!-- SEARCH FORM -->
+      <div class="search-container">
+        <form role="search">
+          <label>
+            <span class="sr-only" hidden>Sök</span>
+            <input type="search" aria-label="Sök" placeholder="Sök" />
+          </label>
+          <button type="submit" aria-label="Sök">🔍</button>
+        </form>
+      </div>
 
       <!-- NAVIGATION MENU -->
       <nav aria-label="Huvudmeny">
