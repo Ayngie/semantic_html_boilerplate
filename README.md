@@ -1,6 +1,6 @@
 # Inlämningsuppgift 1, HTML
 
-Detta är inlämningsuppgift 1 i Jennis kurs: 'HTML, CSS, JS', på Medieinstitutets Systemutvcklare .Net utbildning med start hösten 2025.
+Detta är en inlämningsuppgift i kursen 'HTML, CSS, JS', på Medieinstitutets utbildning Systemutvcklare .Net
 
 ## Beskrivning av uppgift:
 
@@ -78,6 +78,8 @@ Jag har lärt mig att ta höjd för att bryta ned uppgiften vad gäller mina tid
 ## Inlämning:
 
 Sker genom att comitta koden och pusha den till GitHub, samt därefter lämna in repo-länken i inlämningsboxen på itsLearning.
+
+Deadline för inlämning: 2025-09-08
 
 ---
 
