@@ -1,6 +1,6 @@
 # Inlämningsuppgift 1, HTML
 
-Detta är en inlämningsuppgift i kursen 'HTML, CSS, JS', på Medieinstitutets utbildning Systemutvcklare .Net
+Detta är en inlämningsuppgift i kursen 'HTML, CSS, JS' på Medieinstitutets utbildning Systemutvcklare .Net (2025-2027).
 
 ## Beskrivning av uppgift:
 
