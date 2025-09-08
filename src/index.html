@@ -15,16 +15,16 @@
     <header>
       <!-- PAGE LOGO AND TITLE -->
       <div class="site-branding">
-      <a href="#" aria-label="Hem">
-        <img
-          src="./assets/round_placeholder_image.png"
-          alt="Platshållare för tidningens logotyp"
-          width="213"
-          height="215"
-          loading="lazy"
-        />
-        <h1>Tidningsnamn</h1>
-      </a>
+        <a href="#" aria-label="Hem">
+          <img
+            src="./assets/round_placeholder_image.png"
+            alt="Platshållare för tidningens logotyp"
+            width="213"
+            height="215"
+            loading="lazy"
+          />
+          <h1>Tidningsnamn</h1>
+        </a>
       </div>
 
       <!-- SEARCH FORM -->
@@ -54,69 +54,68 @@
     </header>
 
     <main>
+      <article>
+        <h2>Huvudartikelns titel</h2>
+        <figure>
+          <img
+            src="./assets/rectangular_placeholder_image.png"
+            alt="Rektangulär platshållar-bild"
+            width="513"
+            height="326"
+            loading="lazy"
+          />
+          <figcaption>Byline</figcaption>
+        </figure>
+
+        <p>
+          Carrot cake muffin donut cotton candy sugar plum. Biscuit caramels
+          chupa chups gummi bears fruitcake marzipan chocolate. Tootsie roll
+          cake bonbon bonbon sweet roll. Gummies chocolate bar pastry tiramisu
+          chocolate sesame snaps. Cupcake biscuit jelly marshmallow liquorice
+          bear claw fruitcake. Jelly donut gummies jelly beans bonbon. Ice cream
+          cake croissant gummies candy canes icing pastry pastry. Cookie ice
+          cream chocolate bonbon cheesecake cookie sweet roll pudding carrot
+          cake. Chocolate bear claw caramels wafer sweet topping sweet.
+        </p>
+
+        <blockquote>
+          Apple pie pie cupcake dessert lollipop icing toffee soufflé. Bonbon
+          ice cream marshmallow sesame snaps chupa chups lemon drops.
+        </blockquote>
+
+        <a href="#">Läs mer</a>
+      </article>
+
+      <article>
+        <h2>Andra artikelns titel</h2>
+
+        <figure>
+          <img
+            src="./assets/rectangular_placeholder_image.png"
+            alt="Rektangulär platshållar-bild"
+            width="513"
+            height="326"
+            loading="lazy"
+          />
+          <figcaption>Byline</figcaption>
+        </figure>
+
+        <p>
+          The path of the righteous man is beset on all sides by the iniquities
+          of the selfish and the tyranny of evil men. Blessed is he who, in the
+          name of charity and good will, shepherds the weak through the valley
+          of darkness, for he is truly his brother's keeper and the finder of
+          lost children. And I will strike down upon thee with great vengeance
+          and furious anger those who would attempt to poison and destroy My
+          brothers. And you will know My name is the Lord when I lay My
+          vengeance upon thee. Now that we know who you are, I know who I am.
+          I'm not a mistake! It all makes sense! In a comic.
+        </p>
+
+        <a href="#">Läs mer</a>
+      </article>
+
       <div>
-        <article>
-          <h2>Huvudartikelns titel</h2>
-          <figure>
-            <img
-              src="./assets/rectangular_placeholder_image.png"
-              alt="Rektangulär platshållar-bild"
-              width="513"
-              height="326"
-              loading="lazy"
-            />
-            <figcaption>Byline</figcaption>
-          </figure>
-
-          <p>
-            Carrot cake muffin donut cotton candy sugar plum. Biscuit caramels
-            chupa chups gummi bears fruitcake marzipan chocolate. Tootsie roll
-            cake bonbon bonbon sweet roll. Gummies chocolate bar pastry tiramisu
-            chocolate sesame snaps. Cupcake biscuit jelly marshmallow liquorice
-            bear claw fruitcake. Jelly donut gummies jelly beans bonbon. Ice
-            cream cake croissant gummies candy canes icing pastry pastry. Cookie
-            ice cream chocolate bonbon cheesecake cookie sweet roll pudding
-            carrot cake. Chocolate bear claw caramels wafer sweet topping sweet.
-          </p>
-
-          <blockquote>
-            Apple pie pie cupcake dessert lollipop icing toffee soufflé. Bonbon
-            ice cream marshmallow sesame snaps chupa chups lemon drops.
-          </blockquote>
-
-          <a href="#">Läs mer</a>
-        </article>
-
-        <article>
-          <h2>Andra artikelns titel</h2>
-
-          <figure>
-            <img
-              src="./assets/rectangular_placeholder_image.png"
-              alt="Rektangulär platshållar-bild"
-              width="513"
-              height="326"
-              loading="lazy"
-            />
-            <figcaption>Byline</figcaption>
-          </figure>
-
-          <p>
-            The path of the righteous man is beset on all sides by the
-            iniquities of the selfish and the tyranny of evil men. Blessed is he
-            who, in the name of charity and good will, shepherds the weak
-            through the valley of darkness, for he is truly his brother's keeper
-            and the finder of lost children. And I will strike down upon thee
-            with great vengeance and furious anger those who would attempt to
-            poison and destroy My brothers. And you will know My name is the
-            Lord when I lay My vengeance upon thee. Now that we know who you
-            are, I know who I am. I'm not a mistake! It all makes sense! In a
-            comic.
-          </p>
-
-          <a href="#">Läs mer</a>
-        </article>
-
         <article>
           <h2>Tredje artikelns titel</h2>
 
@@ -140,81 +139,81 @@
 
           <a href="#">Läs mer</a>
         </article>
+
+        <aside aria-labelledby="tipsa-redaktionen">
+          <h2 id="tipsa-redaktionen">Tipsa redaktionen</h2>
+          <form>
+            <fieldset>
+              <legend class="sr-only">
+                Fyll i fälten för att tipsa redaktionen
+              </legend>
+
+              <label>
+                <span>Ditt namn</span>
+                <input
+                  type="text"
+                  name="fullName"
+                  placeholder="För- och efternamn"
+                  required
+                />
+              </label>
+
+              <label
+                ><span>Din e-post</span>
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="exempel@exempel.se"
+                  required
+                />
+              </label>
+
+              <label>
+                <span>Din telefon</span>
+                <input
+                  type="tel"
+                  name="phone"
+                  placeholder="+46701234567"
+                  required
+                />
+              </label>
+
+              <label>
+                <span>Välj ämne</span>
+                <select name="subject" required>
+                  <option value="">↓</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="question">Fråga</option>
+                  <option value="other">Annat</option>
+                </select>
+              </label>
+
+              <label
+                ><span>Meddelande</span>
+                <textarea
+                  name="message"
+                  rows="4"
+                  placeholder="Skriv ditt meddelande här..."
+                  required
+                ></textarea>
+              </label>
+
+              <label
+                ><span>Kontakta mig</span>
+                <input type="checkbox" name="kontaktaMig" />
+              </label>
+
+              <input type="submit" value="Skicka" />
+
+              <details>
+                <summary><span>GDPR och villkor</span><span> ↓ </span></summary>
+                <p>GDPR info...</p>
+                <p>Villkor info...</p>
+              </details>
+            </fieldset>
+          </form>
+        </aside>
       </div>
-
-      <aside aria-labelledby="tipsa-redaktionen">
-        <h2 id="tipsa-redaktionen">Tipsa redaktionen</h2>
-        <form>
-          <fieldset>
-            <legend class="sr-only">
-              Fyll i fälten för att tipsa redaktionen
-            </legend>
-
-            <label>
-              <span>Ditt namn</span>
-              <input
-                type="text"
-                name="fullName"
-                placeholder="För- och efternamn"
-                required
-              />
-            </label>
-
-            <label
-              ><span>Din e-post</span>
-              <input
-                type="email"
-                name="email"
-                placeholder="exempel@exempel.se"
-                required
-              />
-            </label>
-
-            <label>
-              <span>Din telefon</span>
-              <input
-                type="tel"
-                name="phone"
-                placeholder="+46701234567"
-                required
-              />
-            </label>
-
-            <label>
-              <span>Välj ämne</span>
-              <select name="subject" required>
-                <option value="">↓</option>
-                <option value="feedback">Feedback</option>
-                <option value="question">Fråga</option>
-                <option value="other">Annat</option>
-              </select>
-            </label>
-
-            <label
-              ><span>Meddelande</span>
-              <textarea
-                name="message"
-                rows="4"
-                placeholder="Skriv ditt meddelande här..."
-                required
-              ></textarea>
-            </label>
-
-            <label
-              ><span>Kontakta mig</span>
-              <input type="checkbox" name="kontaktaMig" />
-            </label>
-
-            <input type="submit" value="Skicka" />
-
-            <details>
-              <summary><span>GDPR och villkor</span><span> ↓ </span></summary>
-              <p>GDPR info...</p>
-              <p>Villkor info...</p>
-            </details>
-          </fieldset>
-        </form>
-      </aside>
     </main>
 
     <footer>
